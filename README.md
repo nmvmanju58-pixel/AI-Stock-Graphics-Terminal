@@ -118,4 +118,16 @@ streamlit run app.py
 
 ---
 
+## ☁️ Deploy as a Website
+
+This dashboard runs as a responsive web app and can be opened from desktop or mobile browsers. To publish it with Streamlit Community Cloud:
+
+1. Sign in to [Streamlit Community Cloud](https://share.streamlit.io/).
+2. Select **Create app**, choose this repository and the `main` branch, and set the app file to `app.py`.
+3. Deploy. Streamlit will provide the public app URL; open that URL on a phone and use the browser's **Add to Home Screen** option to keep it handy.
+
+The app fetches market history from Yahoo Finance and loads the included `keras_model.h5` model. Forecasts are experimental and are not financial advice.
+
+---
+
 > 💡 *A practical introduction to turning raw stock market data into actionable insights using Python.*
